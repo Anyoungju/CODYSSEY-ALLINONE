@@ -99,12 +99,14 @@ React의 상태와 렌더링 개념을 배우기 전, 상태를 바꾸고 DOM에
 - API: loadProjects → loading 및 renderProjects → fetch 응답의 response.ok 검사 → 배열 여부 검사 → 성공이면 projects 저장·success, 실패면 catch에서 error → finally에서 타이머 정리 및 renderProjects 호출. loading은 ‘프로젝트 로딩 중...’, error는 오류 설명과 재시도 버튼, 성공한 빈 배열은 ‘표시할 프로젝트가 없습니다’를 표시합니다. 재시도 click은 loadProjects를 다시 호출하므로 error → loading → success/error로 진행합니다.
 - 목록 가공: 응답 배열에서 filter로 fork·보관 저장소를 제외합니다. 렌더 시 filter로 선택 언어를 고른 뒤, map으로 각 객체를 카드 HTML로 바꾸고 join으로 합쳐 innerHTML에 반영합니다. 배열을 고르는 단계와 화면 구조를 만드는 단계가 다릅니다.
 - 폼: submit → preventDefault → 이름·이메일·메시지 각각 trim 검사 → 이메일 형식 검사 → errors와 submitted 변경 → renderForm. 실패하면 첫 오류 필드로 초점을 이동하고, 성공하면 입력 확인 메시지를 표시합니다. input 이벤트도 해당 필드를 재검증해 수정 직후 오류를 해제합니다.
-- CSS 변수: --text는 본문·입력 색, --accent는 버튼·강조색, --font는 글꼴, --space는 간격 설계의 기준값입니다. data-theme의 변수값을 바꾸면 같은 컴포넌트 규칙이 새 색을 사용하므로 테마마다 모든 요소의 CSS를 중복 작성하지 않아도 됩니다.
+- CSS 변수: --text는 본문·입력 색, --accent는 버튼·강조색, --font는 글꼴입니다. data-theme의 변수값을 바꾸면 같은 컴포넌트 규칙이 새 색을 사용하므로 테마마다 모든 요소의 CSS를 중복 작성하지 않아도 됩니다.
 - 파일 책임: index.html은 콘텐츠·접근성 구조, css/style.css는 배치·반응형·테마 표현, js/main.js는 이벤트·상태·API·DOM 갱신을 맡습니다.
 
 ## 네이토 사전평가 이력
 
-2026-12-15 1차 결과는 **67% (10/15)**입니다. [원본 결과](evaluation/naito-attempt-1.json) · [항목별 평가](evaluation/naito-attempt-1.md). 기능 관련 항목은 통과했으며 #7 시맨틱 선택, #9 이벤트 선택, #13 레이아웃 선택, #14 상태 관리 목적, #15 모바일 퍼스트 이유의 설명을 위에 보강했습니다. 보강 후 결과는 실제 재평가가 끝난 뒤 별도로 기록합니다.
+2026-12-15 1차 결과는 **67% (10/15)**입니다. [원본 결과](evaluation/naito-attempt-1.json) · [항목별 평가](evaluation/naito-attempt-1.md). 기능 관련 항목은 통과했으며 #7 시맨틱 선택, #9 이벤트 선택, #13 레이아웃 선택, #14 상태 관리 목적, #15 모바일 퍼스트 이유의 설명을 위에 보강했습니다.
+
+**2차 결과: 100% (15/15), 2026-12-15 11:16:23.** 평가 대상은 main의 `428eee8`입니다. [2차 원본 결과](evaluation/naito-attempt-2.json) · [항목별 평가](evaluation/naito-attempt-2.md). 15개 항목 모두 PASS이며, 최대 3회 중 2회 사용했습니다. 이는 네이토 AI 사전평가 결과이고 동료평가 요청·최종 미션 완료 처리는 수행하지 않았습니다.
 
 ## 실제 검증
 
