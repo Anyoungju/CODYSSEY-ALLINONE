@@ -1,0 +1,133 @@
+{
+  "repository_url": "https://github.com/Anyoungju/CODYSSEY-ALLINONE",
+  "branch": "main",
+  "score_percent": 67,
+  "passed": 10,
+  "total": 15,
+  "summary": "AI 사전평가 결과\n\n평가 시각: 2026-12-15 11:12:47\n\n67%\n(10 / 15 항목 통과)\n종합 평가\n\n반응형 레이아웃, 테마 지속성, 햄버거/스크롤/Top 버튼, GitHub API, 폼 검증, 파일 분리는 잘 구현됐다. 다만 시맨틱·레이아웃 선택·이벤트/상태 설명과 모바일 퍼스트 이유 서술은 부족하다.",
+  "items": [
+    {
+      "number": 1,
+      "status": "PASS",
+      "evidence": "1-1/README.md > '모바일 퍼스트 반응형 | 768px·1024px 분기, Flexbox 네비게이션, auto-fit/minmax Grid 카드'",
+      "strength": "모바일 퍼스트와 분기 레이아웃이 함께 보인다.",
+      "gap": "viewport 메타와 미디어쿼리 설명을 함께 쓰면 더 명확하다.",
+      "action": "기준 뷰포트와 분기 이유를 한 줄 더 적기."
+    },
+    {
+      "number": 2,
+      "status": "PASS",
+      "evidence": "1-1/README.md > 'CSS 변수·다크모드 | :root 및 [data-theme=\"dark\"], localStorage 저장, 시스템 테마 초기 감지'",
+      "strength": "테마 저장과 초기 감지 흐름이 드러난다.",
+      "gap": "새로고침 유지 과정을 더 짧게 풀어 쓰면 좋다.",
+      "action": "토글→저장→복원 순서를 문서에 분리해 적기."
+    },
+    {
+      "number": 3,
+      "status": "PASS",
+      "evidence": "1-1/README.md > '햄버거 메뉴 | classList.toggle('active'), aria-expanded, Escape 닫기, 앵커 이동 후 닫기'",
+      "strength": "메뉴, 닫기, 앵커 이동 후 정리가 모두 있다.",
+      "gap": "스크롤 애니메이션과 맨 위 버튼 설명은 별도 표기가 있으면 좋다.",
+      "action": "인터랙션별 동작 조건을 항목별로 정리하기."
+    },
+    {
+      "number": 4,
+      "status": "PASS",
+      "evidence": "1-1/README.md > 'API 상태 | 로딩·성공·오류/재시도·빈 결과'",
+      "strength": "상태를 로딩/오류/빈 결과로 나눴다.",
+      "gap": "재시도 흐름 설명을 조금 더 명확히 하면 좋다.",
+      "action": "상태별 화면 문구와 전환 조건을 함께 적기."
+    },
+    {
+      "number": 5,
+      "status": "PASS",
+      "evidence": "1-1/README.md > '폼 | 이름·이메일·메시지 필수값, 이메일 형식, 입력 중 오류 해제, 첫 오류 초점'",
+      "strength": "필수값과 이메일 검증, 실시간 해제가 있다.",
+      "gap": "첫 오류 초점 이동 설명을 더 드러내면 좋다.",
+      "action": "검증 순서를 한 단계씩 문장으로 나누기."
+    },
+    {
+      "number": 6,
+      "status": "PASS",
+      "evidence": "1-1/README.md > '├── index.html\\n├── css/style.css\\n├── js/main.js'",
+      "strength": "HTML, CSS, JS가 분리된 구조가 보인다.",
+      "gap": "각 파일의 책임 설명은 더 보강할 수 있다.",
+      "action": "파일별 역할을 한 줄씩 덧붙이기."
+    },
+    {
+      "number": 7,
+      "status": "FAIL",
+      "evidence": "1-1/README.md > '시맨틱 header, nav, main, section, article, footer 구성'",
+      "strength": "시맨틱 태그 사용은 확인된다.",
+      "gap": "선택 기준 설명이 없다.",
+      "action": "태그별 역할과 채택 이유를 짧게 덧붙이기."
+    },
+    {
+      "number": 8,
+      "status": "PASS",
+      "evidence": "1-1/css/style.css > ':root {'",
+      "strength": "CSS 변수 선언이 시작점부터 보인다.",
+      "gap": "색상·폰트 변수 활용 사례를 더 설명하면 좋다.",
+      "action": "변수로 관리한 값의 예시를 문서에 정리하기."
+    },
+    {
+      "number": 9,
+      "status": "FAIL",
+      "evidence": "1-1/js/main.js > 'themeButton.addEventListener('click', () => {'",
+      "strength": "addEventListener는 실제로 사용했다.",
+      "gap": "인라인 회피·이벤트 위임·유지보수성 설명이 없다.",
+      "action": "리스너 선택 이유와 위임 여부를 문서로 보강하기."
+    },
+    {
+      "number": 10,
+      "status": "PASS",
+      "evidence": "1-1/README.md > '이벤트 → 상태 → 화면'",
+      "strength": "이벤트에서 화면 갱신까지의 흐름이 정리돼 있다.",
+      "gap": "상태 변경 예시가 더 있으면 이해가 쉽다.",
+      "action": "각 단계의 실제 함수명을 함께 적기."
+    },
+    {
+      "number": 11,
+      "status": "PASS",
+      "evidence": "1-1/README.md > 'GitHub API | fetch + async/await + try/catch, 12초 타임아웃, 공개 저장소 동적 렌더링'",
+      "strength": "비동기 호출과 예외 처리 흐름이 드러난다.",
+      "gap": "성공/오류 분기 설명을 더 세분화하면 좋다.",
+      "action": "성공·실패 처리 경로를 한 줄씩 보강하기."
+    },
+    {
+      "number": 12,
+      "status": "PASS",
+      "evidence": "1-1/js/main.js > 'state.projects.filter(' / 'list.innerHTML = projects.map('",
+      "strength": "filter와 map으로 목록을 가공해 렌더링한다.",
+      "gap": "카드 변환 의도를 더 분리해 설명하면 좋다.",
+      "action": "가공 단계와 렌더 단계의 역할을 나눠 적기."
+    },
+    {
+      "number": 13,
+      "status": "FAIL",
+      "evidence": "1-1/README.md > 'Flexbox 네비게이션, auto-fit/minmax Grid 카드'",
+      "strength": "Flexbox와 Grid 사용 위치는 보인다.",
+      "gap": "레이아웃 선택 이유가 설명되지 않는다.",
+      "action": "각 레이아웃을 쓴 이유를 항목별로 서술하기."
+    },
+    {
+      "number": 14,
+      "status": "FAIL",
+      "evidence": "1-1/README.md > '상태를 바꾸고 DOM에 반영하는 흐름을 함수로 분리했습니다.'",
+      "strength": "state 개념을 사용한 점은 확인된다.",
+      "gap": "상태 중앙화·재렌더 트리거·예측 가능성 설명이 없다.",
+      "action": "상태 관리 목적을 문장으로 명시하기."
+    },
+    {
+      "number": 15,
+      "status": "FAIL",
+      "evidence": "1-1/README.md > '모바일 퍼스트 반응형'",
+      "strength": "모바일 퍼스트 구조는 적용됐다.",
+      "gap": "점진적 확장·퍼포먼스 이유 설명이 없다.",
+      "action": "모바일 우선 채택 이유를 짧게 추가하기."
+    }
+  ],
+  "tabs": [
+    "시도 1(10/15)✓"
+  ]
+}
