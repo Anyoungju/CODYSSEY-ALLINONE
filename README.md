@@ -1,5 +1,10 @@
 # CODYSSEY ALL-IN-ONE · 대전 올인원 과제
 
+## 학습 3-3 · 4-2 (2026-12-21)
+
+- [3-3 AI 커밋·PR 초안 CLI](3-3/README.md): 구현·테스트 10개 통과. 실제 API 호출은 키 설정 후 검증 필요.
+- [4-2 서버 문단속](4-2/README.md): Ubuntu 실제 실습, 제공 앱 5단계·READY·리슨 확인 및 방화벽·ACL 복구 보너스 완료. [수행 내역서](4-2/docs/worklog.md).
+
 ## 1-1 · 나를 소개하는 웹페이지 처음부터 만들기 (개편 과정)
 
 **[오늘도 영주 포트폴리오](https://anyoungju.github.io/CODYSSEY-ALLINONE/)** · **[과제 소스·실행 방법·스크린샷](1-1/README.md)**

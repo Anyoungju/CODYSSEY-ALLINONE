@@ -1,0 +1,23 @@
+test_clean_repository_never_calls_api (test_main.DraftTests.test_clean_repository_never_calls_api) ... ok
+test_commit_and_pr_http_workflow (test_main.DraftTests.test_commit_and_pr_http_workflow) ... [INFO] Git 수집 완료: diff 7줄
+[INFO] AI API 요청 횟수: 1
+[INFO] Git 수집 완료: diff 7줄
+[INFO] AI API 요청 횟수: 1
+ok
+test_format_validation (test_main.DraftTests.test_format_validation) ... ok
+test_http_and_network_errors_hide_credentials (test_main.DraftTests.test_http_and_network_errors_hide_credentials) ... [INFO] AI API 요청 횟수: 1
+[INFO] AI API 요청 횟수: 1
+ok
+test_missing_key (test_main.DraftTests.test_missing_key) ... ok
+test_nested_directory_rejected (test_main.DraftTests.test_nested_directory_rejected) ... ok
+test_preview_never_calls_api (test_main.DraftTests.test_preview_never_calls_api) ... [INFO] Git 수집 완료: diff 7줄
+[INFO] 미리보기: AI API 호출 횟수 0
+ok
+test_real_git_masks_and_excludes_sensitive_file (test_main.DraftTests.test_real_git_masks_and_excludes_sensitive_file) ... ok
+test_safe_limit (test_main.DraftTests.test_safe_limit) ... ok
+test_staged_only (test_main.DraftTests.test_staged_only) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 15.880s
+
+OK
