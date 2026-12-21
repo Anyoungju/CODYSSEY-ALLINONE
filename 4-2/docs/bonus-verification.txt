@@ -1,0 +1,74 @@
++ sudo ufw --force delete allow 20022/tcp
+Rule deleted
+Rule deleted (v6)
++ sudo ufw --force delete allow 15034/tcp
+Rule deleted
+Rule deleted (v6)
++ sudo ufw status verbose
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
++ sudo setfacl -x u:agent-test,d:u:agent-test /home/agent-admin/agent-app/upload_files
++ getfacl /home/agent-admin/agent-app/upload_files
+getfacl: Removing leading '/' from absolute path names
++ sudo -u agent-test touch /home/agent-admin/agent-app/upload_files/bonus-write.txt
+# file: home/agent-admin/agent-app/upload_files
+# owner: agent-admin
+# group: agent-common
+# flags: -s-
+user::rwx
+group::rwx
+mask::rwx
+other::---
+default:user::rwx
+default:group::rwx
+default:mask::rwx
+default:other::---
+
++ sudo -u agent-test rm /home/agent-admin/agent-app/upload_files/bonus-write.txt
++ sudo ufw allow 20022/tcp
+Rule added
+Rule added (v6)
++ sudo ufw allow 15034/tcp
+Rule added
+Rule added (v6)
++ sudo setfacl -m u:agent-test:r-x,d:u:agent-test:r-x /home/agent-admin/agent-app/upload_files
++ sudo ufw status verbose
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+20022/tcp                  ALLOW IN    Anywhere                  
+15034/tcp                  ALLOW IN    Anywhere                  
+20022/tcp (v6)             ALLOW IN    Anywhere (v6)             
+15034/tcp (v6)             ALLOW IN    Anywhere (v6)             
+
++ getfacl /home/agent-admin/agent-app/upload_files
+getfacl: Removing leading '/' from absolute path names
+# file: home/agent-admin/agent-app/upload_files
+# owner: agent-admin
+# group: agent-common
+# flags: -s-
+user::rwx
+user:agent-test:r-x
+group::rwx
+mask::rwx
+other::---
+default:user::rwx
+default:user:agent-test:r-x
+default:group::rwx
+default:mask::rwx
+default:other::---
+
++ sudo -u agent-test touch /home/agent-admin/agent-app/upload_files/forbidden.txt
+touch: cannot touch '/home/agent-admin/agent-app/upload_files/forbidden.txt': Permission denied
+PASS: read-only ACL restored
++ echo 'PASS: read-only ACL restored'
++ ss -tlnH
++ grep 20022
+LISTEN 0      128    0.0.0.0:20022 0.0.0.0:*
+LISTEN 0      128       [::]:20022    [::]:*
